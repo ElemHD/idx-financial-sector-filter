@@ -1,0 +1,723 @@
+[
+  {
+    "no": 1,
+    "ticker": "BBCA",
+    "name": "PT Bank Central Asia Tbk.",
+    "subsector": "Perbankan",
+    "category": "Bank Umum Swasta"
+  },
+  {
+    "no": 2,
+    "ticker": "BBRI",
+    "name": "PT Bank Rakyat Indonesia (Persero) Tbk.",
+    "subsector": "Perbankan",
+    "category": "Bank BUMN (Himbara)"
+  },
+  {
+    "no": 3,
+    "ticker": "BMRI",
+    "name": "PT Bank Mandiri (Persero) Tbk.",
+    "subsector": "Perbankan",
+    "category": "Bank BUMN (Himbara)"
+  },
+  {
+    "no": 4,
+    "ticker": "BBNI",
+    "name": "PT Bank Negara Indonesia (Persero) Tbk.",
+    "subsector": "Perbankan",
+    "category": "Bank BUMN (Himbara)"
+  },
+  {
+    "no": 5,
+    "ticker": "BBTN",
+    "name": "PT Bank Tabungan Negara (Persero) Tbk.",
+    "subsector": "Perbankan",
+    "category": "Bank BUMN (Himbara)"
+  },
+  {
+    "no": 6,
+    "ticker": "BRIS",
+    "name": "PT Bank Syariah Indonesia Tbk.",
+    "subsector": "Perbankan",
+    "category": "Bank Syariah / BUMN"
+  },
+  {
+    "no": 7,
+    "ticker": "BNGA",
+    "name": "PT Bank CIMB Niaga Tbk.",
+    "subsector": "Perbankan",
+    "category": "Bank Umum Swasta"
+  },
+  {
+    "no": 8,
+    "ticker": "BDMN",
+    "name": "PT Bank Danamon Indonesia Tbk.",
+    "subsector": "Perbankan",
+    "category": "Bank Umum Swasta"
+  },
+  {
+    "no": 9,
+    "ticker": "NISP",
+    "name": "PT Bank OCBC NISP Tbk.",
+    "subsector": "Perbankan",
+    "category": "Bank Umum Swasta"
+  },
+  {
+    "no": 10,
+    "ticker": "PNBN",
+    "name": "PT Bank Pan Indonesia Tbk.",
+    "subsector": "Perbankan",
+    "category": "Bank Umum Swasta"
+  },
+  {
+    "no": 11,
+    "ticker": "MEGA",
+    "name": "PT Bank Mega Tbk.",
+    "subsector": "Perbankan",
+    "category": "Bank Umum Swasta"
+  },
+  {
+    "no": 12,
+    "ticker": "BNLI",
+    "name": "PT Bank Permata Tbk.",
+    "subsector": "Perbankan",
+    "category": "Bank Umum Swasta"
+  },
+  {
+    "no": 13,
+    "ticker": "BTPN",
+    "name": "PT Bank SMBC Indonesia Tbk.",
+    "subsector": "Perbankan",
+    "category": "Bank Umum Swasta"
+  },
+  {
+    "no": 14,
+    "ticker": "BTPS",
+    "name": "PT Bank BTPN Syariah Tbk.",
+    "subsector": "Perbankan",
+    "category": "Bank Syariah"
+  },
+  {
+    "no": 15,
+    "ticker": "BJBR",
+    "name": "PT Bank Pembangunan Daerah Jawa Barat dan Banten Tbk.",
+    "subsector": "Perbankan",
+    "category": "Bank Pembangunan Daerah (BPD)"
+  },
+  {
+    "no": 16,
+    "ticker": "BJTM",
+    "name": "PT Bank Pembangunan Daerah Jawa Timur Tbk.",
+    "subsector": "Perbankan",
+    "category": "Bank Pembangunan Daerah (BPD)"
+  },
+  {
+    "no": 17,
+    "ticker": "BEKS",
+    "name": "PT Bank Pembangunan Daerah Banten (Perseroda) Tbk.",
+    "subsector": "Perbankan",
+    "category": "Bank Pembangunan Daerah (BPD)"
+  },
+  {
+    "no": 18,
+    "ticker": "ARTO",
+    "name": "PT Bank Jago Tbk.",
+    "subsector": "Perbankan",
+    "category": "Bank Digital"
+  },
+  {
+    "no": 19,
+    "ticker": "BBYB",
+    "name": "PT Bank Neo Commerce Tbk.",
+    "subsector": "Perbankan",
+    "category": "Bank Digital"
+  },
+  {
+    "no": 20,
+    "ticker": "BANK",
+    "name": "PT Bank Aladin Syariah Tbk.",
+    "subsector": "Perbankan",
+    "category": "Bank Digital Syariah"
+  },
+  {
+    "no": 21,
+    "ticker": "BBHI",
+    "name": "PT Allo Bank Indonesia Tbk.",
+    "subsector": "Perbankan",
+    "category": "Bank Digital"
+  },
+  {
+    "no": 22,
+    "ticker": "AGRO",
+    "name": "PT Bank Raya Indonesia Tbk.",
+    "subsector": "Perbankan",
+    "category": "Bank Digital / Anak BUMN"
+  },
+  {
+    "no": 23,
+    "ticker": "AMAR",
+    "name": "PT Bank Amar Indonesia Tbk.",
+    "subsector": "Perbankan",
+    "category": "Bank Digital"
+  },
+  {
+    "no": 24,
+    "ticker": "BCIC",
+    "name": "PT Bank JTrust Indonesia Tbk.",
+    "subsector": "Perbankan",
+    "category": "Bank Umum Swasta"
+  },
+  {
+    "no": 25,
+    "ticker": "MAYA",
+    "name": "PT Bank Mayapada Internasional Tbk.",
+    "subsector": "Perbankan",
+    "category": "Bank Umum Swasta"
+  },
+  {
+    "no": 26,
+    "ticker": "BBKP",
+    "name": "PT Bank KB Bukopin Tbk.",
+    "subsector": "Perbankan",
+    "category": "Bank Umum Swasta"
+  },
+  {
+    "no": 27,
+    "ticker": "BBMD",
+    "name": "PT Bank Mestika Dharma Tbk.",
+    "subsector": "Perbankan",
+    "category": "Bank Umum Swasta"
+  },
+  {
+    "no": 28,
+    "ticker": "BGTG",
+    "name": "PT Bank Ganesha Tbk.",
+    "subsector": "Perbankan",
+    "category": "Bank Umum Swasta"
+  },
+  {
+    "no": 29,
+    "ticker": "BINA",
+    "name": "PT Bank Ina Perdana Tbk.",
+    "subsector": "Perbankan",
+    "category": "Bank Umum Swasta"
+  },
+  {
+    "no": 30,
+    "ticker": "BMAS",
+    "name": "PT Bank Maspion Indonesia Tbk.",
+    "subsector": "Perbankan",
+    "category": "Bank Umum Swasta"
+  },
+  {
+    "no": 31,
+    "ticker": "BNBA",
+    "name": "PT Bank Bumi Arta Tbk.",
+    "subsector": "Perbankan",
+    "category": "Bank Umum Swasta"
+  },
+  {
+    "no": 32,
+    "ticker": "BNII",
+    "name": "PT Bank Maybank Indonesia Tbk.",
+    "subsector": "Perbankan",
+    "category": "Bank Umum Swasta"
+  },
+  {
+    "no": 33,
+    "ticker": "BSIM",
+    "name": "PT Bank Sinarmas Tbk.",
+    "subsector": "Perbankan",
+    "category": "Bank Umum Swasta"
+  },
+  {
+    "no": 34,
+    "ticker": "BSWD",
+    "name": "PT Bank of India Indonesia Tbk.",
+    "subsector": "Perbankan",
+    "category": "Bank Umum Swasta"
+  },
+  {
+    "no": 35,
+    "ticker": "BVIC",
+    "name": "PT Bank Victoria International Tbk.",
+    "subsector": "Perbankan",
+    "category": "Bank Umum Swasta"
+  },
+  {
+    "no": 36,
+    "ticker": "DNAR",
+    "name": "PT Bank Oke Indonesia Tbk.",
+    "subsector": "Perbankan",
+    "category": "Bank Umum Swasta"
+  },
+  {
+    "no": 37,
+    "ticker": "INPC",
+    "name": "PT Bank Artha Graha Internasional Tbk.",
+    "subsector": "Perbankan",
+    "category": "Bank Umum Swasta"
+  },
+  {
+    "no": 38,
+    "ticker": "MCOR",
+    "name": "PT Bank China Construction Bank Indonesia Tbk.",
+    "subsector": "Perbankan",
+    "category": "Bank Umum Swasta"
+  },
+  {
+    "no": 39,
+    "ticker": "NOBU",
+    "name": "PT Bank Nationalnobu Tbk.",
+    "subsector": "Perbankan",
+    "category": "Bank Umum Swasta"
+  },
+  {
+    "no": 40,
+    "ticker": "PNBS",
+    "name": "PT Bank Panin Dubai Syariah Tbk.",
+    "subsector": "Perbankan",
+    "category": "Bank Syariah"
+  },
+  {
+    "no": 41,
+    "ticker": "SDRA",
+    "name": "PT Bank Woori Saudara Indonesia 1906 Tbk.",
+    "subsector": "Perbankan",
+    "category": "Bank Umum Swasta"
+  },
+  {
+    "no": 42,
+    "ticker": "BACA",
+    "name": "PT Bank Capital Indonesia Tbk.",
+    "subsector": "Perbankan",
+    "category": "Bank Umum Swasta"
+  },
+  {
+    "no": 43,
+    "ticker": "BABP",
+    "name": "PT Bank MNC Internasional Tbk.",
+    "subsector": "Perbankan",
+    "category": "Bank Umum Swasta"
+  },
+  {
+    "no": 44,
+    "ticker": "BKSW",
+    "name": "PT Bank QNB Indonesia Tbk.",
+    "subsector": "Perbankan",
+    "category": "Bank Umum Swasta"
+  },
+  {
+    "no": 45,
+    "ticker": "MASB",
+    "name": "PT Bank Multiarta Sentosa Tbk.",
+    "subsector": "Perbankan",
+    "category": "Bank Umum Swasta"
+  },
+  {
+    "no": 46,
+    "ticker": "SUPA",
+    "name": "PT Super Bank Indonesia Tbk.",
+    "subsector": "Perbankan",
+    "category": "Bank Digital"
+  },
+  {
+    "no": 47,
+    "ticker": "ADMF",
+    "name": "PT Adira Dinamika Multi Finance Tbk.",
+    "subsector": "Lembaga Pembiayaan",
+    "category": "Pembiayaan Konsumen"
+  },
+  {
+    "no": 48,
+    "ticker": "BFIN",
+    "name": "PT BFI Finance Indonesia Tbk.",
+    "subsector": "Lembaga Pembiayaan",
+    "category": "Pembiayaan Konsumen"
+  },
+  {
+    "no": 49,
+    "ticker": "CFIN",
+    "name": "PT Clipan Finance Indonesia Tbk.",
+    "subsector": "Lembaga Pembiayaan",
+    "category": "Pembiayaan Konsumen"
+  },
+  {
+    "no": 50,
+    "ticker": "WOMF",
+    "name": "PT Wahana Ottomitra Multiartha Tbk.",
+    "subsector": "Lembaga Pembiayaan",
+    "category": "Pembiayaan Konsumen"
+  },
+  {
+    "no": 51,
+    "ticker": "MFIN",
+    "name": "PT Mandala Multifinance Tbk.",
+    "subsector": "Lembaga Pembiayaan",
+    "category": "Pembiayaan Konsumen"
+  },
+  {
+    "no": 52,
+    "ticker": "IMJS",
+    "name": "PT Indomobil Multi Jasa Tbk.",
+    "subsector": "Lembaga Pembiayaan",
+    "category": "Pembiayaan & Jasa Otomotif"
+  },
+  {
+    "no": 53,
+    "ticker": "VRNA",
+    "name": "PT Mizuho Leasing Indonesia Tbk.",
+    "subsector": "Lembaga Pembiayaan",
+    "category": "Pembiayaan & Leasing"
+  },
+  {
+    "no": 54,
+    "ticker": "TRUS",
+    "name": "PT Trust Finance Indonesia Tbk.",
+    "subsector": "Lembaga Pembiayaan",
+    "category": "Pembiayaan Konsumen"
+  },
+  {
+    "no": 55,
+    "ticker": "BBLD",
+    "name": "PT Buana Finance Tbk.",
+    "subsector": "Lembaga Pembiayaan",
+    "category": "Pembiayaan & Leasing"
+  },
+  {
+    "no": 56,
+    "ticker": "DEFI",
+    "name": "PT Danasupra Erapacific Tbk.",
+    "subsector": "Lembaga Pembiayaan",
+    "category": "Pembiayaan Usaha"
+  },
+  {
+    "no": 57,
+    "ticker": "FUJI",
+    "name": "PT Fuji Finance Indonesia Tbk.",
+    "subsector": "Lembaga Pembiayaan",
+    "category": "Pembiayaan Usaha"
+  },
+  {
+    "no": 58,
+    "ticker": "HDFA",
+    "name": "PT Radana Bhaskara Finance Tbk.",
+    "subsector": "Lembaga Pembiayaan",
+    "category": "Pembiayaan Konsumen"
+  },
+  {
+    "no": 59,
+    "ticker": "IBFN",
+    "name": "PT Intan Baru Prana Tbk.",
+    "subsector": "Lembaga Pembiayaan",
+    "category": "Pembiayaan Alat Berat"
+  },
+  {
+    "no": 60,
+    "ticker": "TIFA",
+    "name": "PT KDB Tifa Finance Tbk.",
+    "subsector": "Lembaga Pembiayaan",
+    "category": "Pembiayaan & Leasing"
+  },
+  {
+    "no": 61,
+    "ticker": "VTNY",
+    "name": "PT Venteny Fortuna International Tbk.",
+    "subsector": "Lembaga Pembiayaan",
+    "category": "Fintech & Pembiayaan"
+  },
+  {
+    "no": 62,
+    "ticker": "TRIM",
+    "name": "PT Trimegah Sekuritas Indonesia Tbk.",
+    "subsector": "Jasa Investasi",
+    "category": "Perusahaan Efek / Sekuritas"
+  },
+  {
+    "no": 63,
+    "ticker": "PANS",
+    "name": "PT Panin Sekuritas Tbk.",
+    "subsector": "Jasa Investasi",
+    "category": "Perusahaan Efek / Sekuritas"
+  },
+  {
+    "no": 64,
+    "ticker": "RELI",
+    "name": "PT Reliance Sekuritas Indonesia Tbk.",
+    "subsector": "Jasa Investasi",
+    "category": "Perusahaan Efek / Sekuritas"
+  },
+  {
+    "no": 65,
+    "ticker": "YULE",
+    "name": "PT Yulie Sekuritas Indonesia Tbk.",
+    "subsector": "Jasa Investasi",
+    "category": "Perusahaan Efek / Sekuritas"
+  },
+  {
+    "no": 66,
+    "ticker": "PADI",
+    "name": "PT Minna Padi Investama Sekuritas Tbk.",
+    "subsector": "Jasa Investasi",
+    "category": "Perusahaan Efek / Sekuritas"
+  },
+  {
+    "no": 67,
+    "ticker": "AMOR",
+    "name": "PT Ashmore Asset Management Indonesia Tbk.",
+    "subsector": "Jasa Investasi",
+    "category": "Manajer Investasi"
+  },
+  {
+    "no": 68,
+    "ticker": "PNLF",
+    "name": "PT Panin Financial Tbk.",
+    "subsector": "Asuransi",
+    "category": "Asuransi Jiwa & Holding"
+  },
+  {
+    "no": 69,
+    "ticker": "PNIN",
+    "name": "PT Paninvest Tbk.",
+    "subsector": "Asuransi",
+    "category": "Asuransi Jiwa"
+  },
+  {
+    "no": 70,
+    "ticker": "TUGU",
+    "name": "PT Asuransi Tugu Pratama Indonesia Tbk.",
+    "subsector": "Asuransi",
+    "category": "Asuransi Umum (Anak BUMN)"
+  },
+  {
+    "no": 71,
+    "ticker": "ASRM",
+    "name": "PT Asuransi Ramayana Tbk.",
+    "subsector": "Asuransi",
+    "category": "Asuransi Umum"
+  },
+  {
+    "no": 72,
+    "ticker": "ASBI",
+    "name": "PT Asuransi Bintang Tbk.",
+    "subsector": "Asuransi",
+    "category": "Asuransi Umum"
+  },
+  {
+    "no": 73,
+    "ticker": "ASDM",
+    "name": "PT Asuransi Dayin Mitra Tbk.",
+    "subsector": "Asuransi",
+    "category": "Asuransi Umum"
+  },
+  {
+    "no": 74,
+    "ticker": "ASJT",
+    "name": "PT Asuransi Jasa Tania Tbk.",
+    "subsector": "Asuransi",
+    "category": "Asuransi Umum"
+  },
+  {
+    "no": 75,
+    "ticker": "ASMI",
+    "name": "PT Asuransi Maximus Graha Persada Tbk.",
+    "subsector": "Asuransi",
+    "category": "Asuransi Umum"
+  },
+  {
+    "no": 76,
+    "ticker": "LPGI",
+    "name": "PT Lippo General Insurance Tbk.",
+    "subsector": "Asuransi",
+    "category": "Asuransi Umum"
+  },
+  {
+    "no": 77,
+    "ticker": "AMAG",
+    "name": "PT Asuransi Multi Artha Guna Tbk.",
+    "subsector": "Asuransi",
+    "category": "Asuransi Umum"
+  },
+  {
+    "no": 78,
+    "ticker": "ABDA",
+    "name": "PT Asuransi Bina Dana Arta Tbk.",
+    "subsector": "Asuransi",
+    "category": "Asuransi Umum"
+  },
+  {
+    "no": 79,
+    "ticker": "AHAP",
+    "name": "PT Asuransi Harta Aman Pratama Tbk.",
+    "subsector": "Asuransi",
+    "category": "Asuransi Umum"
+  },
+  {
+    "no": 80,
+    "ticker": "JMAS",
+    "name": "PT Asuransi Jiwa Syariah Jasa Mitra Abadi Tbk.",
+    "subsector": "Asuransi",
+    "category": "Asuransi Jiwa Syariah"
+  },
+  {
+    "no": 81,
+    "ticker": "LIFE",
+    "name": "PT Asuransi Jiwa Sinarmas MSIG Tbk.",
+    "subsector": "Asuransi",
+    "category": "Asuransi Jiwa"
+  },
+  {
+    "no": 82,
+    "ticker": "BHAT",
+    "name": "PT Bhakti Multi Artha Tbk.",
+    "subsector": "Asuransi",
+    "category": "Asuransi Jiwa"
+  },
+  {
+    "no": 83,
+    "ticker": "MREI",
+    "name": "PT Maskapai Reasuransi Indonesia Tbk.",
+    "subsector": "Asuransi",
+    "category": "Reasuransi"
+  },
+  {
+    "no": 84,
+    "ticker": "VINS",
+    "name": "PT Victoria Insurance Tbk.",
+    "subsector": "Asuransi",
+    "category": "Asuransi Umum"
+  },
+  {
+    "no": 85,
+    "ticker": "MTWI",
+    "name": "PT Malacca Trust Wuwungan Insurance Tbk.",
+    "subsector": "Asuransi",
+    "category": "Asuransi Umum"
+  },
+  {
+    "no": 86,
+    "ticker": "YOII",
+    "name": "PT Asuransi Digital Bersama Tbk.",
+    "subsector": "Asuransi",
+    "category": "Asuransi Digital"
+  },
+  {
+    "no": 87,
+    "ticker": "SRTG",
+    "name": "PT Saratoga Investama Sedaya Tbk.",
+    "subsector": "Holding & Investasi",
+    "category": "Perusahaan Investasi"
+  },
+  {
+    "no": 88,
+    "ticker": "SMMA",
+    "name": "PT Sinarmas Multiartha Tbk.",
+    "subsector": "Holding & Investasi",
+    "category": "Holding Keuangan"
+  },
+  {
+    "no": 89,
+    "ticker": "APIC",
+    "name": "PT Pacific Strategic Financial Tbk.",
+    "subsector": "Holding & Investasi",
+    "category": "Holding Keuangan"
+  },
+  {
+    "no": 90,
+    "ticker": "BCAP",
+    "name": "PT MNC Kapital Indonesia Tbk.",
+    "subsector": "Holding & Investasi",
+    "category": "Holding Keuangan"
+  },
+  {
+    "no": 91,
+    "ticker": "DNET",
+    "name": "PT Indoritel Makmur Internasional Tbk.",
+    "subsector": "Holding & Investasi",
+    "category": "Perusahaan Investasi"
+  },
+  {
+    "no": 92,
+    "ticker": "LPPS",
+    "name": "PT Lenox Pasifik Investama Tbk.",
+    "subsector": "Holding & Investasi",
+    "category": "Perusahaan Investasi"
+  },
+  {
+    "no": 93,
+    "ticker": "NICK",
+    "name": "PT Charnic Capital Tbk.",
+    "subsector": "Holding & Investasi",
+    "category": "Perusahaan Investasi"
+  },
+  {
+    "no": 94,
+    "ticker": "OCAP",
+    "name": "PT Onix Capital Tbk.",
+    "subsector": "Holding & Investasi",
+    "category": "Holding Keuangan"
+  },
+  {
+    "no": 95,
+    "ticker": "PEGE",
+    "name": "PT Panca Global Kapital Tbk.",
+    "subsector": "Holding & Investasi",
+    "category": "Holding Keuangan"
+  },
+  {
+    "no": 96,
+    "ticker": "PLAS",
+    "name": "PT Polaris Investama Tbk.",
+    "subsector": "Holding & Investasi",
+    "category": "Perusahaan Investasi"
+  },
+  {
+    "no": 97,
+    "ticker": "POOL",
+    "name": "PT Pool Advista Indonesia Tbk.",
+    "subsector": "Holding & Investasi",
+    "category": "Perusahaan Investasi"
+  },
+  {
+    "no": 98,
+    "ticker": "SFAN",
+    "name": "PT Surya Fajar Capital Tbk.",
+    "subsector": "Holding & Investasi",
+    "category": "Holding Keuangan"
+  },
+  {
+    "no": 99,
+    "ticker": "VICO",
+    "name": "PT Victoria Investama Tbk.",
+    "subsector": "Holding & Investasi",
+    "category": "Holding Keuangan"
+  },
+  {
+    "no": 100,
+    "ticker": "CASA",
+    "name": "PT Capital Financial Indonesia Tbk.",
+    "subsector": "Holding & Investasi",
+    "category": "Holding Keuangan"
+  },
+  {
+    "no": 101,
+    "ticker": "GSMF",
+    "name": "PT Equity Development Investment Tbk.",
+    "subsector": "Holding & Investasi",
+    "category": "Holding Keuangan"
+  },
+  {
+    "no": 102,
+    "ticker": "PALM",
+    "name": "PT Provident Investasi Bersama Tbk.",
+    "subsector": "Holding & Investasi",
+    "category": "Perusahaan Investasi"
+  },
+  {
+    "no": 103,
+    "ticker": "STAR",
+    "name": "PT Buana Artha Anugerah Tbk.",
+    "subsector": "Holding & Investasi",
+    "category": "Perusahaan Investasi"
+  }
+]

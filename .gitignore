@@ -1,0 +1,49 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+config.json
+!config.example.json
+credentials.json
+token.json
+*.pem
+*.key
+*.secret
+
+# Raw Research Datasets, Outputs & Databases
+Dataset/
+dataset/
+raw_data/
+Hasil_Filter_NonKeuangan/
+Hasil_Filter_Sample/
+sample_data/
+*.sqlite
+*.sqlite3
+*.db
+*.csv
+*.dta
+*.xlsx
+*.xls
+*.parquet
+*.log
+!Daftar_Saham_Sektor_Keuangan_BEI.xlsx
+
+# Python Bytecode & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Packaging & Archives
+*.zip
+
+# IDE & OS Metadata
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
